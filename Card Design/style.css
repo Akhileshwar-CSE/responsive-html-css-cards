@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Comforter+Brush&family=Edu+NSW+ACT+Hand+Pre:wght@400..700&family=Edu+VIC+WA+NT+Hand:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter','sans-serif';
+    text-decoration: none;
+}
+
+body{
+    width: 100vw;
+    text-align: center;
+    background-color: var(--background-color);
+    padding:0.1rem;
+
+}
+.Card-title{
+    letter-spacing: 7px;
+}
+
+.card-content{
+    max-width: 1280px;
+    margin: 3rem ;
+    padding: 1rem ;
+    /* background-color: antiquewhite; */
+}
+
+.Cardtitle{
+    font-weight: bold;
+    color: #333131;
+    font-size: 2rem;
+    text-align: center;
+}
+
+.card-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:2rem;
+} 
+
+.cardX{
+    transform: all ;
+    margin-bottom: 2rem;
+    border: 3px solid #333131;
+    margin:2rem;
+
+    margin-left: 6rem;
+    border-radius: 0.3rem;
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+}
+.cardI{
+    transform: all ;
+    margin-bottom: 2rem;
+    border: 3px solid #333131;
+    margin:2rem;
+
+    margin-left: 6rem;
+    border-radius: 0.3rem;
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+}
+.cardY{
+    transform: all ;
+    margin-bottom: 2rem;
+    border: 3px solid #333131;
+    margin:2rem;
+
+    margin-left: 6rem;
+    border-radius: 0.3rem;
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+}
+.cardX:hover{
+    background-color:rgb(111, 99, 101);
+    
+    color: white;
+    .read-button{
+    background-color: white;
+    color: #333131;
+    border-color: aliceblue; 
+
+}
+}
+.read-button:hover{
+    border-radius: 6.9px;
+}
+ 
+
+.cardI:hover{
+    background-color:rgb(238, 40, 73);
+    border-color: aliceblue;
+    color: white;
+
+    .read-button{
+    background-color: white;
+    color:rgb(238,40,73);
+    border-color: aliceblue; 
+    /* border-radius: 1rem; */
+
+}
+}
+/* .read-button:hover{
+    border-radius: 6px;
+} */
+
+.cardY:hover{
+    background-color :red;
+    border-color: aliceblue;
+    color: white;
+    .read-button{
+    background-color: white;
+    color: #e81414;
+     border-color: aliceblue; 
+
+}
+}
+   
+
+
+.feature-svg{
+    width:5.5rem;
+    height: 5.5rem;
+    margin-top: 1rem;
+
+}
+
+.card-title{
+    font-weight: bold;
+    font-size: 2rem;
+    margin-top: 1rem;
+}
+
+.card-para{
+    font-size: 1.1rem;
+    margin: 2rem auto;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Poppins',sans-serif;
+
+}
+
+.button{
+    margin-bottom: 3rem;
+    
+}
+
+.read-button{
+    font-size: 15px;
+    color: white;
+    font-family: 'Poppins',sans-serif;
+    margin: 22px ;
+    background-color: black;
+    border: 1px solid black;
+    padding: 15px 5px;
+    border-radius: 25px;
+}
+
+@media (max-width:900px){
+    .card-grid{
+        display: flex;
+        flex-direction: column;
+    }
+}
+
